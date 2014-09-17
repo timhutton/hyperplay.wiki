@@ -11,5 +11,5 @@ Polyhedra:
 Honeycombs:
 * [{4,3,4}, the cubic honeycomb](http://timhutton.github.io/hyperplay/index_sliders.html?f0=1.4142&f1=1.1547&f2=0)
 * [{4,3,5}, the order-5 cubic honeycomb](http://timhutton.github.io/hyperplay/index_sliders.html?f0=1.413&f1=1.148&f2=-0.342)
-* [{5,3,5}](http://timhutton.github.io/hyperplay/index_sliders.html?f0=1.176&f1=0.714&f2=-0.347)
-* [{5,3,6}](http://timhutton.github.io/hyperplay/index_sliders.html?f0=1.176&f1=0.714&f2=-0.612)
+* [{5,3,4}](http://timhutton.github.io/hyperplay/index_sliders.html?f0=1.176&f1=0.714&f2=-0.347)
+* [{5,3,5}](http://timhutton.github.io/hyperplay/index_sliders.html?f0=1.176&f1=0.714&f2=-0.612)
