@@ -6,6 +6,7 @@ Polygons:
 Polyhedra:
 * [{3,3}, the tetrahedron](http://timhutton.github.io/hyperplay/index_sliders.html?f0=1.732&f1=1.633&f2=1)
 * [{4,3}, the cube](http://timhutton.github.io/hyperplay/index_sliders.html?f0=1.4142&f1=1.1547&f2=-5)
+* [{3,4}, the octahedron](http://timhutton.github.io/hyperplay/index_sliders.html?f0=1.732&f1=1.414&f2=-5.000)
 * [{5,3}, the dodecahedron](http://timhutton.github.io/hyperplay/index_sliders.html?f0=1.176&f1=0.714&f2=1)
 * [{3,5}, the icosahedron](http://timhutton.github.io/hyperplay/index_sliders.html?f0=1.732&f1=1.051&f2=-5)
 * [{5,5/2}, the great dodecahedron](http://timhutton.github.io/hyperplay/index_sliders.html?f0=1.176&f1=1.051&f2=-5.000)
