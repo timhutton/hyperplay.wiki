@@ -13,6 +13,9 @@ Polyhedra:
 * [{5/2,5}, the small stellated dodecahedron](http://timhutton.github.io/hyperplay/index_sliders.html?f0=1.903&f1=1.699&f2=-5)
 * [{5/2,3}, the great stellated dodecahedron](http://timhutton.github.io/hyperplay/index_sliders.html?f0=1.903&f1=1.869&f2=-5)
 
+Plane tilings:
+* [{6,3}, the honeycomb](http://timhutton.github.io/hyperplay/index_sliders.html?f0=1.000&f1=0.000&f2=0.000)
+
 Honeycombs:
 * [{4,3,4}, the cubic honeycomb](http://timhutton.github.io/hyperplay/index_sliders.html?f0=1.4142&f1=1.1547&f2=0)
 * [{4,3,5}, the order-5 cubic honeycomb](http://timhutton.github.io/hyperplay/index_sliders.html?f0=1.413&f1=1.148&f2=-0.342)
