@@ -10,7 +10,8 @@ Polyhedra:
 * [{5,3}, the dodecahedron](http://timhutton.github.io/hyperplay/index_sliders.html?f0=1.176&f1=0.714&f2=1)
 * [{3,5}, the icosahedron](http://timhutton.github.io/hyperplay/index_sliders.html?f0=1.732&f1=1.051&f2=-5)
 * [{5,5/2}, the great dodecahedron](http://timhutton.github.io/hyperplay/index_sliders.html?f0=1.176&f1=1.051&f2=-5.000)
-* [{5/2,5}, the small stellated dodecahedron](http://timhutton.github.io/hyperplay/index_sliders.html?f0=1.903&f1=1.699&f2=-4.332)
+* [{5/2,5}, the small stellated dodecahedron](http://timhutton.github.io/hyperplay/index_sliders.html?f0=1.903&f1=1.699&f2=-5)
+* [{5/2,3}, the great stellated dodecahedron](http://timhutton.github.io/hyperplay/index_sliders.html?f0=1.903&f1=1.869&f2=-5)
 
 Honeycombs:
 * [{4,3,4}, the cubic honeycomb](http://timhutton.github.io/hyperplay/index_sliders.html?f0=1.4142&f1=1.1547&f2=0)
