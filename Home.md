@@ -1,5 +1,8 @@
 Some interesting locations:
 
+Polygons:
+* [{5/2}, the pentagram](http://timhutton.github.io/hyperplay/index_sliders.html?f0=1.903&f1=-4.505&f2=-4.332)
+
 Polyhedra:
 * [{3,3}, the tetrahedron](http://timhutton.github.io/hyperplay/index_sliders.html?f0=1.732&f1=1.633&f2=1)
 * [{5,3}, the dodecahedron](http://timhutton.github.io/hyperplay/index_sliders.html?f0=1.176&f1=0.714&f2=1)
