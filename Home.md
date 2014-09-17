@@ -17,6 +17,7 @@ Plane tilings:
 * [{3,6}, the triangular tiling](http://timhutton.github.io/hyperplay/index_sliders.html?f0=1.732&f1=0&f2=-5)
 * [{4,4}, the square tiling](http://timhutton.github.io/hyperplay/index_sliders.html?f0=1.4142&f1=0&f2=-5)
 * [{6,3}, the honeycomb](http://timhutton.github.io/hyperplay/index_sliders.html?f0=1.000&f1=0.000&f2=0.000)
+* [{4,5}, the order-5 square tiling](http://timhutton.github.io/hyperplay/index_sliders.html?f0=1.414&f1=-0.316&f2=-5.000)
 
 Honeycombs:
 * [{4,3,4}, the cubic honeycomb](http://timhutton.github.io/hyperplay/index_sliders.html?f0=1.4142&f1=1.1547&f2=0)
