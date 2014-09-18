@@ -31,4 +31,5 @@ Honeycombs:
 Polychora: (4D polyhedra)
 * [{3,3,4}, the 16-cell](http://timhutton.github.io/hyperplay/index_sliders.html?f0=1.732&f1=1.633&f2=0.474)
 * [{4,3,3}, the tesseract](http://timhutton.github.io/hyperplay/index_sliders.html?f0=1.414&f1=1.155&f2=0.471)
-* there are 4 other convex regular polychora, plus 10 non-convex regular polychora
+* [{5,3,3}, the 120-cell](http://timhutton.github.io/hyperplay/index_sliders.html?f0=1.176&f1=0.714&f2=0.047)
+* there are 3 other convex regular polychora, plus 10 non-convex regular polychora
