@@ -24,7 +24,7 @@ Plane tilings:
 Honeycombs:
 * [{4,3,4}, the cubic honeycomb](http://timhutton.github.io/hyperplay/index_sliders.html?f0=1.4142&f1=1.1547&f2=0)
 * [{4,3,5}, the order-5 cubic honeycomb](http://timhutton.github.io/hyperplay/index_sliders.html?f0=1.413&f1=1.1547&f2=-0.35)
-* [{5,3,4}, the order-4 dodecahedral honeycomb](http://timhutton.github.io/hyperplay/index_sliders.html?f0=1.176&f1=0.714&f2=-0.347)
+* [{5,3,4}, the order-4 dodecahedral honeycomb](http://timhutton.github.io/hyperplay/index_sliders.html?f0=1.176&f1=0.714&f2=-0.350)
 * [{5,3,5}, the order-5 dodecahedral honeycomb](http://timhutton.github.io/hyperplay/index_sliders.html?f0=1.176&f1=0.714&f2=-0.612)
 * [{3,5,3}, the icosahedral honeycomb](http://timhutton.github.io/hyperplay/index_sliders.html?f0=1.732&f1=1.051&f2=-0.622)
 
